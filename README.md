@@ -26,7 +26,7 @@
 
 ```cpp
 struct Rahul {
-    string home   = "Dallas, TX";
+    string home   = "Austin, TX";
     string school = "Texas A&M · Computer Science";
     vector<string> into = {"ML", "systems", "seeing the world"};
 };
