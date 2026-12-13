@@ -51,5 +51,13 @@ struct Rahul {
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rxhxl-sxngh/rxhxl-sxngh/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rxhxl-sxngh/rxhxl-sxngh/output/snake-light.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/rxhxl-sxngh/rxhxl-sxngh/output/snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <sub>Got a good story from somewhere far away? I'd love to hear it. Say hi. 🌍</sub>
 </p>
